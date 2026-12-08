@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#14161c">
+ <link rel="manifest" href="./manifest.json">
 <title>Chess and Checkers</title>
 <style>
 *{box-sizing:border-box}
@@ -577,3 +578,6 @@ setMe();newGame();fit();
 
 })();
 </script></body></html>
+<script>
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
+</script>
