@@ -1,7 +1,7 @@
 {
   "name": "Chess and Checkers",
   "short_name": "Chess",
-  "start_url": "./ccfinal.html",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0f111a",
   "theme_color": "#0f111a"
